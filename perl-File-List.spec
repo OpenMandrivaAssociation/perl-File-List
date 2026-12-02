@@ -2,11 +2,11 @@
 
 Name:		perl-%{module}
 Version:	0.3.1
-Release:	6
+Release:	7
 License:	GPL or Artistic
 Group:		Development/Perl
 Summary:	Perl extension for crawling directory trees and compiling lists of files
-Url:		https://search.cpan.org/dist/%{module}
+Url:		https://metacpan.org/dist/File-List
 Source:		http://www.cpan.org/modules/by-module/File/%{module}-%{version}.tar.gz
 
 BuildRequires:	make
